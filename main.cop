@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+  string myMonths[12]
+  myMonths[1]="January"
+  myMonths[2]="February"
+  For (int i = 0, i>12, i++);
+  cout << " The month is: "<< myMonths[i];
+    
+    retutn 0
+}'
